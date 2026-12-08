@@ -6,7 +6,8 @@ function App() {
 
   const currentYear = 2026;
 
-
+  const favoriteColor = "Purple";
+  
   return (
 
     <div>
@@ -23,7 +24,7 @@ function App() {
         <li>Another thing I'm excited to build is actual websites</li>
         <li>The last thing I'm excited to build is things inside a terminal cause it feels more like actual coding</li>
       </ul>
-
+      <p>My favorite color is {favoriteColor}.</p>
     </div>
 
   );

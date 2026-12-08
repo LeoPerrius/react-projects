@@ -2,7 +2,7 @@ import './App.css'
 
 function App() {
 
-  const yourName = "Your Name Here";
+  const yourName = "Leo Perrius";
 
   const currentYear = 2026;
 
@@ -18,6 +18,11 @@ function App() {
       <p>I’m learning React in {currentYear}.</p>
 
       <p>This is my first React component!</p>
+      <ul>
+        <li>One thing I'm excited to build with react is more webpages</li>
+        <li>Another thing I'm excited to build is actual websites</li>
+        <li>The last thing I'm excited to build is things inside a terminal cause it feels more like actual coding</li>
+      </ul>
 
     </div>
 

@@ -6,7 +6,8 @@ function App() {
 
   const currentYear = 2026;
 
-
+  const favoriteColor = "Purple";
+  
   return (
 
     <div>
@@ -25,6 +26,7 @@ function App() {
       </ul>
 
       <img src={cat} alt="A cute cat" />
+      <p>My favorite color is {favoriteColor}.</p>
     </div>
 
   );

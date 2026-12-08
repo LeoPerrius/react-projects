@@ -1,5 +1,5 @@
 import './App.css'
-
+import cat from './assets/cat.jpg';
 function App() {
 
   const yourName = "Leo Perrius";
@@ -24,6 +24,7 @@ function App() {
         <li>The last thing I'm excited to build is things inside a terminal cause it feels more like actual coding</li>
       </ul>
 
+      <img src={cat} alt="A cute cat" />
     </div>
 
   );
